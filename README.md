@@ -1,6 +1,6 @@
 # Tippity's website
 
-The website of Tippity, a puzzle game for iPhone by 7 District Game, at https://czagnos.github.io/tippity-site/: the
+The website of Tippity, a puzzle game for iPhone by 7 District Game, at https://tippitygames.com/: the
 home page, the privacy policy (`privacy/`) and the support page (`support/`). GitHub Pages serves this repository's
 `main` branch as it is: plain HTML and CSS, no build step and no scripts.
 
@@ -24,7 +24,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
 Then open http://127.0.0.1:8000/. The not-found page shows only on GitHub Pages: its links start from the site's
-root, `/tippity-site/`, so that it works at any missing address.
+root, `/`, so that it works at any missing address.
 
 ## The privacy policy
 
@@ -57,7 +57,7 @@ website itself.
   the legal basis of the policy's Turkish law (KVKK) section, after its legal check.
 - In the repository's settings: Pages deploys from `main`, the root folder, with HTTPS enforced.
 - The site's address is in the pages' canonical and Open Graph tags, `404.html` and `tools/check.py`; a move to
-  another address (a domain of the studio's own) changes them together.
+  another address changes them together, along with the `CNAME` file.
 
 ## Licenses
 

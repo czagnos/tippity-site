@@ -33,7 +33,7 @@ HEAD = """<!doctype html>
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/site.css">
-  <link rel="canonical" href="https://czagnos.github.io/tippity-site/privacy/">
+  <link rel="canonical" href="https://tippitygames.com/privacy/">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
