@@ -16,7 +16,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CSP = ("default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; "
        "form-action 'none'; upgrade-insecure-requests")
-SITE = "https://czagnos.github.io/tippity-site/"
+SITE = "https://tippitygames.com/"
 # Links a visitor may follow out of the site. Nothing is ever loaded from another site.
 OUTBOUND = ("https://docs.github.com/", "https://apps.apple.com/")
 BANNED_TAGS = {"script", "style", "iframe", "frame", "object", "embed", "form", "input", "base", "applet"}
