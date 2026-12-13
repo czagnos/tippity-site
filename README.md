@@ -9,7 +9,7 @@ home page, the privacy policy (`privacy/`) and the support page (`support/`). Gi
 ```
 index.html            the home page
 privacy/index.html    the privacy policy, written by tools/build_privacy.py from the game's policy
-support/index.html    the support page: contact, the Player ID, questions
+support/index.html    the support page: contact and questions
 404.html              page not found
 assets/site.css       the site's style, in the game's Kadife colours
 assets/fonts/         DM Serif Display and DM Sans, with their licenses (SIL OFL 1.1)

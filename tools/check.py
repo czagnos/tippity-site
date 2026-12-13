@@ -18,7 +18,10 @@ CSP = ("default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; b
        "form-action 'none'; upgrade-insecure-requests")
 SITE = "https://tippitygames.com/"
 # Links a visitor may follow out of the site. Nothing is ever loaded from another site.
-OUTBOUND = ("https://docs.github.com/", "https://apps.apple.com/")
+OUTBOUND = ("https://docs.github.com/", "https://apps.apple.com/",
+            # The privacy policy's links: Google's policies and ad settings, and the regulators players can complain to.
+            "https://policies.google.com/", "https://myadcenter.google.com", "https://www.priv.gc.ca",
+            "https://www.cai.gouv.qc.ca", "https://www.oaic.gov.au", "https://www.kvkk.gov.tr")
 BANNED_TAGS = {"script", "style", "iframe", "frame", "object", "embed", "form", "input", "base", "applet"}
 SECRETS = [
     (r"script\.google\.com", "an Apps Script address (private service addresses stay out of this repository)"),
